@@ -17,3 +17,22 @@ Description: Extinction et démarrage programmés du PC
  Éteint et rallume le PC à heures fixes, et le réveille avec les alarmes de
  l'application Aube du téléphone. Tout reste sur le réseau local.
 
+Package: aube
+Architecture: all
+Version: 0.0.17
+Priority: optional
+Section: utils
+Maintainer: LarchitecT <development.larchitect@gmail.com>
+Installed-Size: 708
+Depends: python3 (>= 3.11), python3-gi, python3-cryptography, gir1.2-gtk-4.0 (>= 4.12), gir1.2-adw-1 (>= 1.5), avahi-daemon, libnotify-bin, util-linux
+Filename: ./aube_0.0.17_all.deb
+Size: 448082
+MD5sum: 623f23de01fac280b1630f4189c3b70a
+SHA1: dc3bf94b6e3018a02b5bbeb6bfcc94e239236ba1
+SHA256: 21549fe0bb67d8096f7d7326a1b592b7bff18a5ded42205f2daab030028e874f
+SHA512: 9d4bfb4cf5e554503ba0298adbdf64e185929af87f4892a1e819f53cf2cbf4bf1b792e0c0c424de7f33ec7b14c0b9ef0838f642dfd66acf365509a53b509d539
+Homepage: https://github.com/L-architec-T/aube
+Description: Extinction et démarrage programmés du PC
+ Éteint et rallume le PC à heures fixes, et le réveille avec les alarmes de
+ l'application Aube du téléphone. Tout reste sur le réseau local.
+
