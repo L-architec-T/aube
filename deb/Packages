@@ -1,0 +1,19 @@
+Package: aube
+Architecture: all
+Version: 0.0.16
+Priority: optional
+Section: utils
+Maintainer: LarchitecT <development.larchitect@gmail.com>
+Installed-Size: 708
+Depends: python3 (>= 3.11), python3-gi, python3-cryptography, gir1.2-gtk-4.0 (>= 4.12), gir1.2-adw-1 (>= 1.5), avahi-daemon, libnotify-bin, util-linux
+Filename: ./aube_0.0.16_all.deb
+Size: 448084
+MD5sum: e208b23f7883523f44884f4d8d7f199a
+SHA1: 945e31b00240d830cf6f9ad9db353051673cf62b
+SHA256: a750a5a38f7316dc9db7347d66a75cb3b8ec3de8bcc3e05e38ce90f1d558279d
+SHA512: ed5cabd9a26c674bb77516afea791724ae3c819f1636ba22b781feb1b1d669ebd132d36362e9cbf028053e99291df0db9b75bb60f072e9f9eeb03e8cfa440b1d
+Homepage: https://github.com/L-architec-T/aube
+Description: Extinction et démarrage programmés du PC
+ Éteint et rallume le PC à heures fixes, et le réveille avec les alarmes de
+ l'application Aube du téléphone. Tout reste sur le réseau local.
+

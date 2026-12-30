@@ -1,0 +1,16 @@
+Architectures: all
+Date: Wed, 30 Dec 2026 10:37:44 +0000
+Label: Aube
+Origin: Aube
+MD5Sum:
+ 00e21ace726d8c6ae62effc76717e764              906 Packages
+ cd5226e20fc8d45eb0795a7b88ba0326              642 Packages.gz
+SHA1:
+ 1b246a2b7b45d00ee64067822b02dea238099ac8              906 Packages
+ b711919bc49f4fb758c5eb3a0e8f5a29f518812b              642 Packages.gz
+SHA256:
+ f6fe61be4aed4385129c118d6f9159d5f305628d3eced30750aa6494de45ae1b              906 Packages
+ 4363fb49b1e6dd1a2d93628f92921e1ed270fa09d867cdd721f97f63ae0e6893              642 Packages.gz
+SHA512:
+ 5ffed3c9d592e3a0a6fd661f1560fa2198e0d0cb8b540b4aaf9908f11efb898f8ffccbd5519dc7fc249f9ec608c72dcd502827721525c75bdf64eaf1882c3542              906 Packages
+ 60c158f7f21f03637841982df58ced35b16ce4cbc0205f43296523ba6ef323a3a4104960ea5a28342b52afeab3a13c7998f72487ceb4b559abc17a3adb535c73              642 Packages.gz
